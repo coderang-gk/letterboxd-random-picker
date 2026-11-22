@@ -1,29 +1,29 @@
 {
-  "id": "lb28c6eec42cccaa5087b5a24079ce47",
-  "generatedAt": "2026-11-15T21:25:27.413Z",
+  "id": "lbd0454c1f4f73ce6dd02ca8e0ee37ec",
+  "generatedAt": "2026-11-22T22:15:29.912Z",
   "watchlistUrl": "https://letterboxd.com/coderang/watchlist/",
   "scrapedMovieCount": 11,
   "movie": {
-    "title": "Incendies",
-    "year": "2010",
-    "displayName": "Incendies (2010)",
-    "link": "https://letterboxd.com/film/incendies/",
-    "synopsis": "A mother&#039;s last wishes send twins Jeanne and Simon on a journey to Middle East in search of their tangled roots. Adapted from Wajdi Mouawad&#039;s acclaimed play, Incendies tells the powerful and moving tale of two young adults&#039; voyage to the core of deep-rooted hatred, never-ending wars and enduring love.",
-    "posterUrl": "https://image.tmdb.org/t/p/original/yH6DAQVgbyj72S66gN4WWVoTjuf.jpg",
+    "title": "Yi Yi",
+    "year": "2000",
+    "displayName": "Yi Yi (2000)",
+    "link": "https://letterboxd.com/film/yi-yi/",
+    "synopsis": "A Taipei family faces personal and moral uncertainty as everyday events test their relationships and sense of purpose.",
+    "posterUrl": "https://image.tmdb.org/t/p/original/mR8dSQZI8X6Z1NClJhFrtJp636z.jpg",
     "posterSource": "tmdb",
     "genres": [],
     "directors": []
   },
   "event": {
-    "summary": "Watch: Incendies (2010)",
-    "description": "Random movie picked from a Letterboxd watchlist.\nMovie: Incendies (2010)\nSynopsis: A mother&#039;s last wishes send twins Jeanne and Simon on a journey to Middle East in search of their tangled roots. Adapted from Wajdi Mouawad&#039;s acclaimed play, Incendies tells the powerful and moving tale of two young adults&#039; voyage to the core of deep-rooted hatred, never-ending wars and enduring love.\nPoster: https://image.tmdb.org/t/p/original/yH6DAQVgbyj72S66gN4WWVoTjuf.jpg\nLetterboxd: https://letterboxd.com/film/incendies/\nWatchlist: https://letterboxd.com/coderang/watchlist/",
-    "date": "2026-11-22",
+    "summary": "Watch: Yi Yi (2000)",
+    "description": "Random movie picked from a Letterboxd watchlist.\nMovie: Yi Yi (2000)\nSynopsis: A Taipei family faces personal and moral uncertainty as everyday events test their relationships and sense of purpose.\nPoster: https://image.tmdb.org/t/p/original/mR8dSQZI8X6Z1NClJhFrtJp636z.jpg\nLetterboxd: https://letterboxd.com/film/yi-yi/\nWatchlist: https://letterboxd.com/coderang/watchlist/",
+    "date": "2026-11-29",
     "start": {
-      "dateTime": "2026-11-22T22:30:00",
+      "dateTime": "2026-11-29T22:30:00",
       "timeZone": "Asia/Kolkata"
     },
     "end": {
-      "dateTime": "2026-11-23T01:00:00",
+      "dateTime": "2026-11-30T01:00:00",
       "timeZone": "Asia/Kolkata"
     }
   }
