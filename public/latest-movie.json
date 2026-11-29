@@ -1,6 +1,6 @@
 {
-  "id": "lbd0454c1f4f73ce6dd02ca8e0ee37ec",
-  "generatedAt": "2026-11-22T22:15:29.912Z",
+  "id": "lbb6f84d6b589e44d7326e9a21081623",
+  "generatedAt": "2026-11-29T22:57:16.232Z",
   "watchlistUrl": "https://letterboxd.com/coderang/watchlist/",
   "scrapedMovieCount": 11,
   "movie": {
@@ -17,13 +17,13 @@
   "event": {
     "summary": "Watch: Yi Yi (2000)",
     "description": "Random movie picked from a Letterboxd watchlist.\nMovie: Yi Yi (2000)\nSynopsis: A Taipei family faces personal and moral uncertainty as everyday events test their relationships and sense of purpose.\nPoster: https://image.tmdb.org/t/p/original/mR8dSQZI8X6Z1NClJhFrtJp636z.jpg\nLetterboxd: https://letterboxd.com/film/yi-yi/\nWatchlist: https://letterboxd.com/coderang/watchlist/",
-    "date": "2026-11-29",
+    "date": "2026-12-06",
     "start": {
-      "dateTime": "2026-11-29T22:30:00",
+      "dateTime": "2026-12-06T22:30:00",
       "timeZone": "Asia/Kolkata"
     },
     "end": {
-      "dateTime": "2026-11-30T01:00:00",
+      "dateTime": "2026-12-07T01:00:00",
       "timeZone": "Asia/Kolkata"
     }
   }
