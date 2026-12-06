@@ -1,29 +1,29 @@
 {
-  "id": "lbb6f84d6b589e44d7326e9a21081623",
-  "generatedAt": "2026-11-29T22:57:16.232Z",
+  "id": "lba84163e4563e74d0e94a9b85c98def",
+  "generatedAt": "2026-12-06T23:00:53.425Z",
   "watchlistUrl": "https://letterboxd.com/coderang/watchlist/",
   "scrapedMovieCount": 11,
   "movie": {
-    "title": "Yi Yi",
-    "year": "2000",
-    "displayName": "Yi Yi (2000)",
-    "link": "https://letterboxd.com/film/yi-yi/",
-    "synopsis": "A Taipei family faces personal and moral uncertainty as everyday events test their relationships and sense of purpose.",
-    "posterUrl": "https://image.tmdb.org/t/p/original/mR8dSQZI8X6Z1NClJhFrtJp636z.jpg",
+    "title": "Chungking Express",
+    "year": "1994",
+    "displayName": "Chungking Express (1994)",
+    "link": "https://letterboxd.com/film/chungking-express/",
+    "synopsis": "Two melancholic Hong Kong policemen fall in love: one with a mysterious underworld figure, the other with a beautiful and ethereal server at a late-night restaurant.",
+    "posterUrl": "https://image.tmdb.org/t/p/original/43I9DcNoCzpyzK8JCkJYpHqHqGG.jpg",
     "posterSource": "tmdb",
     "genres": [],
     "directors": []
   },
   "event": {
-    "summary": "Watch: Yi Yi (2000)",
-    "description": "Random movie picked from a Letterboxd watchlist.\nMovie: Yi Yi (2000)\nSynopsis: A Taipei family faces personal and moral uncertainty as everyday events test their relationships and sense of purpose.\nPoster: https://image.tmdb.org/t/p/original/mR8dSQZI8X6Z1NClJhFrtJp636z.jpg\nLetterboxd: https://letterboxd.com/film/yi-yi/\nWatchlist: https://letterboxd.com/coderang/watchlist/",
-    "date": "2026-12-06",
+    "summary": "Watch: Chungking Express (1994)",
+    "description": "Random movie picked from a Letterboxd watchlist.\nMovie: Chungking Express (1994)\nSynopsis: Two melancholic Hong Kong policemen fall in love: one with a mysterious underworld figure, the other with a beautiful and ethereal server at a late-night restaurant.\nPoster: https://image.tmdb.org/t/p/original/43I9DcNoCzpyzK8JCkJYpHqHqGG.jpg\nLetterboxd: https://letterboxd.com/film/chungking-express/\nWatchlist: https://letterboxd.com/coderang/watchlist/",
+    "date": "2026-12-13",
     "start": {
-      "dateTime": "2026-12-06T22:30:00",
+      "dateTime": "2026-12-13T22:30:00",
       "timeZone": "Asia/Kolkata"
     },
     "end": {
-      "dateTime": "2026-12-07T01:00:00",
+      "dateTime": "2026-12-14T01:00:00",
       "timeZone": "Asia/Kolkata"
     }
   }
